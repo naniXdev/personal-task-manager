@@ -547,9 +547,14 @@ footer a:focus-visible {
     text-decoration: underline;
 }
 
-@media (min-width: 768px) {
+/* Add Task and My Tasks side by side */
+.task-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--large-space);
+}
 
-    @media (min-width: 768px) {
+@media (min-width: 768px) {
 
     .stats-container {
         grid-template-columns: repeat(2, 1fr);
@@ -578,5 +583,26 @@ footer a:focus-visible {
     .category-card:nth-child(5) {
         grid-column: 4 / 6;
     }
+
 }
+
+@media (min-width: 1024px) {
+
+    .stats-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .category-container {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+    .category-card {
+        grid-column: auto;
+    }
+
+    .task-layout {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        align-items: start;
+    }
+
 }
