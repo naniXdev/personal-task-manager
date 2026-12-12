@@ -175,3 +175,23 @@ body {
     padding: 4px 10px;
     border-radius: 20px;
 }
+.task-card input[type="checkbox"] {
+    accent-color: var(--wine-red);
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    margin-top: var(--small-space);
+}
+
+.task-card label {
+    color: var(--cocoa);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.task-card label:hover {
+    color: var(--wine-red);
+}
