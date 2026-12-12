@@ -90,3 +90,52 @@ body {
     background-color: var(--vanilla-cream);
     color: var(--cherry-red);
 }
+
+.dashboard {
+    background-color: var(--vanilla-cream);
+    color: var(--cocoa);
+    padding: var(--large-space);
+    margin: var(--large-space);
+    border-radius: var(--large-round);
+}
+
+.dashboard h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--cherry-red);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.dashboard-subtitle {
+    color: var(--cocoa);
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.4rem;
+}
+
+.stats-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium-space);
+}
+
+.stats-card {
+    background-color: var(--blush-pink);
+    padding: var(--medium-space);
+    border-radius: var(--medium-round);
+    text-align: center;
+}
+
+.stats-label {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    color: var(--cocoa);
+    margin: 0;
+}
+
+.stats-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cherry-red);
+    margin: var(--small-space) 0 0;
+}
