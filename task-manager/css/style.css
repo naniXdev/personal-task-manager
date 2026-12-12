@@ -7,12 +7,11 @@
 
 :root {
     /* Colors */
-    --cherry-red: #B8324A;
-    --vanilla-cream: #FFF3DF;
-    --daisy-pink: #F4A7B9;
-    --blush-pink: #FCE3E8;
+     --wine-red: #722F40;
     --cocoa: #49343A;
-    --pure-white: #FFFFFF;
+    --light-sand: #E8D8BD;
+    --warm-ivory: #F7F0E3;
+    --muted-terracotta: #A77B68;
 
     /* Spacing */
     --small-space: 8px;
@@ -28,15 +27,16 @@
 
 body {
     font-family: 'Quicksand', sans-serif;
-    background-color: var(--cherry-red);
-    color: var(--vanilla-cream);
+    background-color: var(--wine-red);
+    color: var(--warm-ivory);
     font-size: 16px;
     line-height: 1.6;
     margin: 0;
 }
 
+
 .site-header {
-    background-color: var(--cherry-red);
+    background-color: var(--wine-red);
     padding: var(--large-space);
     display: flex;
     flex-direction: column;
@@ -49,14 +49,14 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 700;
-    color: var(--vanilla-cream);
+    color: var(--warm-ivory);
     margin: 0;
 }
 
 .site-subtitle {
     font-family: 'Dancing Script', cursive;
     font-size: 1.3rem;
-    color: var(--daisy-pink);
+    color: var(--light-sand);
     margin: 0;
 }
 
@@ -77,7 +77,7 @@ body {
 .navigation-links a {
     display: block;
     text-decoration: none;
-    color: var(--vanilla-cream);
+    color: var(--warm-ivory);
     font-family: 'Quicksand', sans-serif;
     font-weight: 700;
     padding: var(--small-space);
@@ -87,13 +87,13 @@ body {
 
 .navigation-links a:hover,
 .navigation-links a:focus-visible {
-    background-color: var(--vanilla-cream);
-    color: var(--cherry-red);
+    background-color: var(--light-sand);
+    color: var(--wine-red);
 }
 
 .dashboard {
-    background-color: var(--vanilla-cream);
-    color: var(--cocoa);
+    background-color: var(--cocoa);
+    color: var(--warm-ivory);
     padding: var(--large-space);
     margin: var(--large-space);
     border-radius: var(--large-round);
@@ -101,28 +101,23 @@ body {
 
 .dashboard h2 {
     font-family: 'Playfair Display', serif;
-    color: var(--cherry-red);
+    color: var(--warm-ivory);
     font-size: 1.8rem;
     margin-top: 0;
 }
 
 .dashboard-subtitle {
-    color: var(--cocoa);
+    color: var(--light-sand);
     font-family: 'Dancing Script', cursive;
     font-size: 1.4rem;
 }
 
-.stats-container {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--medium-space);
-}
-
 .stats-card {
-    background-color: var(--blush-pink);
+    background-color: var(--light-sand);
     padding: var(--medium-space);
     border-radius: var(--medium-round);
     text-align: center;
+    border: 1px solid var(--muted-terracotta);
 }
 
 .stats-label {
@@ -136,6 +131,6 @@ body {
     font-family: 'Playfair Display', serif;
     font-size: 2rem;
     font-weight: 700;
-    color: var(--cherry-red);
+    color: var(--wine-red);
     margin: var(--small-space) 0 0;
 }
