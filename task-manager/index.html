@@ -61,10 +61,10 @@
 
     </div>
 </section>
- <section id="add-task">
+ <section id="add-task" class="add-task">
 
             <h2>Add a Task</h2>
-     <form>
+     <form class="task-form">
          <label for="task-title">Task Title:</label>
          <input type="text" id="task-title" name="task-title" required>
 
@@ -99,23 +99,24 @@
             <option value="in-progress">In Progress</option>
             <option value="completed">Completed</option>
         </select>
-
-         <input type="checkbox" id="reminder" name="reminder">
-        <label for="reminder">Set a Reminder</label>
+         <div class="reminder">
+             <input type="checkbox" id="reminder" name="reminder">
+             <label for="reminder">Set a Reminder</label>
+         </div>
          <button type="submit">Add Task</button>
      </form>
  </section>
     
-<section id="my-tasks">
+<section id="my-tasks" class="my-tasks">
     <h2>My Tasks</h2>
     <!-- Task 1 -->
-    <div>
+    <div class="task-card">
     <h3>Practice JavaScript Basics</h3>
-    <p>Review variables, data types, operators, and functions.</p>
-    <p>Due Date: December 15, 2026</p>
-    <p>Priority: High</p>
-    <p>Category: Education</p>
-    <p>Status: In Progress</p>
+    <p><strong>Task:</strong> Review variables, data types, operators, and functions.</p>
+    <p><strong>Due Date: December 15, 2026</p>
+    <p><strong>Priority: High</p>
+    <p><strong>Category: Education</p>
+    <p><strong>Status: In Progress</p>
 
     <input type="checkbox" id="task-1" name="task-1">
     <label for="task-1">Mark as Completed</label>
@@ -125,13 +126,13 @@
 </div>
 
      <!-- Task 2 -->
-    <div>
+    <div class="task-card">
         <h3>Study Operating Systems</h3>
-        <p>Review process scheduling and memory management.</p>
-        <p>Due Date: December 13, 2026</p>
-        <p>Priority: High</p>
-        <p>Category: Education</p>
-        <p>Status: Pending</p>
+        <p><strong>Task:</strong> Review process scheduling and memory management.</p>
+        <p><strong>Due Date: December 13, 2026</p>
+        <p><strong>Priority: High</p>
+        <p><strong>Category: Education</p>
+        <p><strong>Status: Pending</p>
 
         <input type="checkbox" id="task-2" name="task-2">
         <label for="task-2">Mark as Completed</label>
@@ -141,13 +142,13 @@
     </div>
 
      <!-- Task 3 -->
-    <div>
+    <div class="task-card">
         <h3>Morning Workout</h3>
-        <p>Complete a home workout session.</p>
-        <p>Due Date: December 12, 2026</p>
-        <p>Priority: Medium</p>
-        <p>Category: Health</p>
-        <p>Status: Completed</p>
+        <p><strong>Task:</strong> Complete a home workout session.</p>
+        <p><strong>Due Date: December 12, 2026</p>
+        <p><strong>Priority: Medium</p>
+        <p><strong>Category: Health</p>
+        <p><strong>Status: Completed</p>
 
         <input type="checkbox" id="task-3" name="task-3" checked>
         <label for="task-3">Mark as Completed</label>
@@ -157,13 +158,13 @@
     </div>
 
      <!-- Task 4 -->
-    <div>
+    <div class="task-card">
         <h3>Organize Study Desk</h3>
-        <p>Clean and organize my study space.</p>
-        <p>Due Date: December 14, 2026</p>
-        <p>Priority: Low</p>
-        <p>Category: Personal</p>
-        <p>Status: Pending</p>
+        <p><strong>Task:</strong> Clean and organize my study space.</p>
+        <p><strong>Due Date: December 14, 2026</p>
+        <p><strong>Priority: Low</p>
+        <p><strong>Category: Personal</p>
+        <p><strong>Status: Pending</p>
 
         <input type="checkbox" id="task-4" name="task-4">
         <label for="task-4">Mark as Completed</label>
@@ -173,13 +174,13 @@
     </div>
 
      <!-- Task 5 -->
-    <div>
+    <div class="task-card">
         <h3>Finish Project Documentation</h3>
-        <p>Prepare and review the project documentation.</p>
-        <p>Due Date: December 16, 2026</p>
-        <p>Priority: Medium</p>
-        <p>Category: Work</p>
-        <p>Status: In Progress</p>
+        <p><strong>Task:</strong> Prepare and review the project documentation.</p>
+        <p><strong>Due Date: December 16, 2026</p>
+        <p><strong>Priority: Medium</p>
+        <p><strong>Category: Work</p>
+        <p><strong>Status: In Progress</p>
 
         <input type="checkbox" id="task-5" name="task-5">
         <label for="task-5">Mark as Completed</label>
