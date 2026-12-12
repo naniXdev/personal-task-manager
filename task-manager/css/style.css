@@ -1,0 +1,42 @@
+
+/* ===== CSS RESET ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ===== CSS VARIABLES ===== */
+
+:root {
+    /* Colors */
+    --primary-color: #8B6FA8;
+    --secondary-color: #E9DDF2;
+    --background-color: #FAF8FC;
+    --text-color: #33303A;
+    --white-color: #FFFFFF;
+    --muted-color: #88818F;
+
+    /* Spacing */
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    /* Border radius */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+}
+
+
+/* ===== GENERAL STYLING ===== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: red;
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
