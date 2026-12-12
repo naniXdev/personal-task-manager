@@ -59,3 +59,34 @@ body {
     color: var(--daisy-pink);
     margin: 0;
 }
+
+.navigation {
+    width: 100%;
+}
+
+.navigation-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--small-space);
+    padding: 0;
+    margin: 0;
+}
+
+.navigation-links a {
+    display: block;
+    text-decoration: none;
+    color: var(--vanilla-cream);
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    padding: var(--small-space);
+    border-radius: var(--small-round);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navigation-links a:hover,
+.navigation-links a:focus-visible {
+    background-color: var(--vanilla-cream);
+    color: var(--cherry-red);
+}
