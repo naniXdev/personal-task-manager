@@ -134,3 +134,24 @@ body {
     color: var(--wine-red);
     margin: var(--small-space) 0 0;
 }
+
+.task-card {
+    background-color: var(--light-sand);
+    color: var(--wine-red);
+    padding: var(--medium-space);
+    margin-bottom: var(--medium-space);
+    border-radius: var(--medium-round);
+    border: 1px solid var(--muted-terracotta);
+}
+
+.task-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--wine-red);
+    margin-top: 0;
+}
+.task-card p {
+    font-weight: normal;
+}
+.task-card p strong {
+    font-weight: 700;
+}
