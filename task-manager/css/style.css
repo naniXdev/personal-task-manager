@@ -150,7 +150,7 @@ body {
     margin-top: 0;
 }
 .task-card p {
-    font-weight: normal;
+    font-weight: 400;
 }
 .task-card p strong {
     font-weight: 700;
