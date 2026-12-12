@@ -155,3 +155,23 @@ body {
 .task-card p strong {
     font-weight: 700;
 }
+.status-pending {
+    background-color: #D6B66A;
+    color: #49343A;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.status-progress {
+    background-color: #76536B;
+    color: #FFFFFF;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.status-completed {
+    background-color: #527C78;
+    color: #FFFFFF;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
