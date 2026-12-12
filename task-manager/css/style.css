@@ -111,6 +111,27 @@ body {
     font-family: 'Dancing Script', cursive;
     font-size: 1.4rem;
 }
+.priority-high {
+    background-color: var(--wine-red);
+    color: var(--warm-ivory);
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.priority-medium {
+    background-color: var(--muted-terracotta);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.priority-low {
+    background-color: #68775A;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
 
 .stats-card {
     background-color: var(--light-sand);
@@ -342,3 +363,95 @@ body {
     background-color: #852626;
 }
 
+.stats-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium-space);
+}
+
+#search-filter {
+    background-color: var(--cocoa);
+    color: var(--warm-ivory);
+    padding: var(--large-space);
+    margin: var(--large-space);
+    border-radius: var(--large-round);
+}
+
+#search-filter h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--warm-ivory);
+    margin-top: 0;
+}
+.filter-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--small-space);
+}
+
+.filter-form > label:first-child,
+.filter-form > input,
+.filter-form > button {
+    grid-column: 1 / -1;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-space);
+    min-width: 0;
+}
+.filter-group label {
+    color: var(--light-sand);
+    font-weight: 700;
+}
+
+.filter-form input,
+.filter-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--muted-terracotta);
+    border-radius: var(--small-round);
+    background-color: var(--warm-ivory);
+    color: var(--cocoa);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+}
+
+.filter-form input:focus,
+.filter-form select:focus {
+    outline: 2px solid var(--light-sand);
+    border-color: var(--wine-red);
+}
+
+.filter-form button {
+    justify-self: center;
+    background-color: var(--light-sand);
+    color: var(--cocoa);
+    padding: 12px 28px;
+    border: none;
+    border-radius: var(--small-round);
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.filter-form button:hover,
+.filter-form button:focus-visible {
+    background-color: var(--muted-terracotta);
+    color: var(--warm-ivory);
+}
+#categories {
+    background-color: var(--cocoa);
+    color: var(--warm-ivory);
+    padding: var(--large-space);
+    margin: var(--large-space);
+    border-radius: var(--large-round);
+}
+
+#categories h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--warm-ivory);
+    margin-top: 0;
+}
