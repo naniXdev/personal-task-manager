@@ -195,3 +195,22 @@ body {
 .task-card label:hover {
     color: var(--wine-red);
 }
+.edit-btn {
+    background-color: #527C91;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 14px;
+    border-radius: var(--small-round);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn {
+    background-color: #A83232;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 14px;
+    border-radius: var(--small-round);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
