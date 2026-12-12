@@ -604,5 +604,36 @@ footer a:focus-visible {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
         align-items: start;
     }
+    .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+}
 
+.navigation {
+    width: auto;
+}
+
+.navigation-links {
+    justify-content: flex-end;
+}
+   .my-tasks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.task-card {
+    margin-bottom: 0;
+}
+
+}
+
+.my-tasks {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medium-space);
+}
+
+.my-tasks h2 {
+    grid-column: 1 / -1;
 }
