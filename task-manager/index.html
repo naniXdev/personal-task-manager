@@ -212,69 +212,80 @@
     <section id="search-filter">
             <h2>Search and Filter Tasks</h2>
 
-            <form>
-                <label for="search-task">Search by Task Name:</label>
-                <input
-                    type="text"
-                    id="search-task"
-                    name="search-task"
-                    placeholder="Enter task name"
-                >
+            
+           <form class="filter-form">
 
-                <label for="filter-category">Filter by Category:</label>
-                <select id="filter-category" name="filter-category">
-                    <option value="">All Categories</option>
-                    <option value="personal">Personal</option>
-                    <option value="education">Education</option>
-                    <option value="work">Work</option>
-                    <option value="health">Health</option>
-                    <option value="other">Other</option>
-                </select>
+    <label for="search-task">Search by Task Name:</label>
+    <input
+        type="text"
+        id="search-task"
+        name="search-task"
+        placeholder="Enter task name"
+    >
 
-                <label for="filter-status">Filter by Status:</label>
-                <select id="filter-status" name="filter-status">
-                    <option value="">All Statuses</option>
-                    <option value="pending">Pending</option>
-                    <option value="in-progress">In Progress</option>
-                    <option value="completed">Completed</option>
-                </select>
+    <div class="filter-group">
+        <label for="filter-category">Filter by Category:</label>
+        <select id="filter-category" name="filter-category">
+            <option value="">All Categories</option>
+            <option value="personal">Personal</option>
+            <option value="education">Education</option>
+            <option value="work">Work</option>
+            <option value="health">Health</option>
+            <option value="other">Other</option>
+        </select>
+    </div>
 
-                <button type="submit">Search Tasks</button>
-            </form>
+    <div class="filter-group">
+        <label for="filter-status">Filter by Status:</label>
+        <select id="filter-status" name="filter-status">
+            <option value="">All Statuses</option>
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed</option>
+        </select>
+    </div>
+
+    <button type="submit">Search Tasks</button>
+
+</form>
     </section>
     <section id="categories">
-            <h2>Task Categories</h2>
+    <h2>Task Categories</h2>
 
-            <div>
-                <h3>Personal</h3>
-                <p>Tasks related to your daily life and personal responsibilities.</p>
-                <p>Example: Organize study desk.</p>
-            </div>
+    <div class="category-container">
 
-            <div>
-                <h3>Education</h3>
-                <p>Tasks related to studying, learning, and academic activities.</p>
-                <p>Example: Practice JavaScript basics.</p>
-            </div>
+        <div class="category-card">
+            <h3>Personal</h3>
+            <p>Tasks related to your daily life and personal responsibilities.</p>
+            <p>Example: Organize study desk.</p>
+        </div>
 
-            <div>
-                <h3>Work</h3>
-                <p>Tasks related to jobs, projects, and professional responsibilities.</p>
-                <p>Example: Finish project documentation.</p>
-            </div>
+        <div class="category-card">
+            <h3>Education</h3>
+            <p>Tasks related to studying, learning, and academic activities.</p>
+            <p>Example: Practice JavaScript basics.</p>
+        </div>
 
-            <div>
-                <h3>Health</h3>
-                <p>Tasks related to physical health and personal wellness.</p>
-                <p>Example: Complete a morning workout.</p>
-            </div>
+        <div class="category-card">
+            <h3>Work</h3>
+            <p>Tasks related to jobs, projects, and professional responsibilities.</p>
+            <p>Example: Finish project documentation.</p>
+        </div>
 
-            <div>
-                <h3>Other</h3>
-                <p>Tasks that do not fit into the other categories.</p>
-                <p>Example: Buy a birthday gift.</p>
-            </div>
-    </section>  
+        <div class="category-card">
+            <h3>Health</h3>
+            <p>Tasks related to physical health and personal wellness.</p>
+            <p>Example: Complete a morning workout.</p>
+        </div>
+
+        <div class="category-card">
+            <h3>Other</h3>
+            <p>Tasks that do not fit into the other categories.</p>
+            <p>Example: Buy a birthday gift.</p>
+        </div>
+
+    </div>
+</section>
     
     <section id="about">
         <h2>About The Daily Nook</h2>
